@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assistant 89</string>
+    <string name="notification_listener_label">Assistant 89 Notification Listener</string>
+    <string name="accessibility_service_description">Assistant 89 uses Accessibility Service to automatically type and send AI-generated replies in WhatsApp and WhatsApp Business.</string>
+</resources>
